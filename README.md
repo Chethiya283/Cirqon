@@ -4,8 +4,9 @@ Cirqon is a MERN web application for electronics students and designers. It brin
 
 Developed for **EE4207 – Web Application Development Mini Project**, University of Ruhuna.
 
-- Live application: https://cirqon-xi.vercel.app
-- Backend API: https://cirqon-api.onrender.com
+- **Live Application (Frontend):** https://cirqon-xi.vercel.app
+- **Backend API (Render):** https://cirqon-api.onrender.com
+  - Handles API requests from the frontend and communicates with MongoDB Atlas.
 
 ## Key Features
 

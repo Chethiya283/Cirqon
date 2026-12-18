@@ -45,8 +45,9 @@ app.use("/api/saved-parts", savedPartRoutes);
 app.use("/api/uploads", uploadRoutes);
 
 app.get("/", (req, res) => {
-  res.json({
+  res.status(200).json({
     message: "Cirqon API is running",
+    status: "OK"
   });
 });
 
